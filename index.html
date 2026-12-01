@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div>
+        <p class="eyebrow">MY PRODUCTIVITY SPACE</p>
+        <h1>My To-Do List</h1>
+        <p class="subtitle">Organize your day, one task at a time.</p>
+      </div>
+      <div class="date" id="todayDate"></div>
+    </header>
+
+    <section class="stats" aria-label="Task summary">
+      <article class="stat-card"><span class="stat-label">Total tasks</span><strong id="totalCount">0</strong></article>
+      <article class="stat-card"><span class="stat-label">Completed</span><strong id="completedCount">0</strong></article>
+      <article class="stat-card"><span class="stat-label">Pending</span><strong id="pendingCount">0</strong></article>
+    </section>
+
+    <section class="task-panel">
+      <h2>Add a new task</h2>
+      <form id="taskForm" class="task-form">
+        <input id="taskInput" type="text" maxlength="120" placeholder="What do you need to do?" autocomplete="off" aria-label="New task">
+        <button type="submit">+ Add task</button>
+      </form>
+      <p id="inputMessage" class="input-message" aria-live="polite"></p>
+
+      <div class="list-heading">
+        <h2>Your tasks</h2>
+        <button id="clearCompleted" class="text-button" type="button">Clear completed</button>
+      </div>
+      <ul id="taskList" class="task-list"></ul>
+      <div id="emptyState" class="empty-state">
+        <div class="empty-icon">✓</div>
+        <h3>You're all caught up!</h3>
+        <p>Add a task above to get started.</p>
+      </div>
+    </section>
+    <footer>Tasks are saved automatically in this browser.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
